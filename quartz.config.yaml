@@ -1,0 +1,44 @@
+# Sifted Ideas: only the settings that differ from Quartz's defaults.
+extends: default
+configuration:
+  pageTitle: Sifted Ideas
+  locale: en-GB
+  analytics: null
+  theme:
+    typography:
+      header: Newsreader
+      body: Newsreader
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#e2e2e6"
+        gray: "#7d8090"
+        darkgray: "#33364a"
+        dark: "#191b24"
+        secondary: "#1f2a6e"
+        tertiary: "#d8432a"
+        highlight: rgba(31, 42, 110, 0.07)
+        textHighlight: "#ffd84a66"
+      darkMode:
+        light: "#14161f"
+        lightgray: "#2c2f3c"
+        gray: "#7a7d90"
+        darkgray: "#d6d5d0"
+        dark: "#eeede8"
+        secondary: "#a9b6ff"
+        tertiary: "#ff7a5e"
+        highlight: rgba(169, 182, 255, 0.09)
+        textHighlight: "#b3aa0288"
+plugins:
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/explorer"
+    options:
+      folderDefaultState: open
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: null
+        Discord Community: null
